@@ -35,5 +35,8 @@
     "jsonwebtoken": "^9.0.2",
     "pg": "^8.23.1",
     "socket.io": "^4.7.5"
+  },
+  "overrides": {
+    "effect": "3.22.6"
   }
 }
