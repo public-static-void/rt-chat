@@ -37,6 +37,7 @@
     "socket.io": "^4.7.5"
   },
   "overrides": {
-    "effect": "3.22.6"
+    "effect": "3.22.6",
+    "mysql2": "^3.25.0"
   }
 }
