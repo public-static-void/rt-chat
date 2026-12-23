@@ -59,7 +59,7 @@ The advisory affects `ws >=8.0.0 <8.23.0` and is a memory-exhaustion denial of s
 | Manifest | `package.json` (repository root) |
 | Entry | `overrides.mysql2` |
 | Value | `^3.25.0` |
-| Resolved version | `(pending npm ci)` |
+| Resolved version | `3.27.0` (`package-lock.json` → `node_modules/mysql2`) |
 | Parent package | `prisma@7.10.1` (devOptional dependency) |
 | Parent-declared range | `mysql2@3.24.4` (exact pin) |
 | Advisory | `GHSA-f763-mv98-7rv9` / `CVE-2026-139877` |
